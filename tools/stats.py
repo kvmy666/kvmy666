@@ -55,7 +55,10 @@ def main(path):
                 raise
             out["modules"][key] = prev
     try:
-        out["commits"] = int(get(f"/search/commits?q=author:{USER}&per_page=1")["total_count"])
+        # The search count depends on the token that asks, so it can come back lower
+        # on some runs. Keep the highest count seen so the banner never drops.
+        found = int(get(f"/search/commits?q=author:{USER}&per_page=1")["total_count"])
+        out["commits"] = max(found, int(old.get("commits", 0)))
     except (urllib.error.URLError, KeyError, ValueError) as e:
         print(f"commits: keeping previous value ({e})", file=sys.stderr)
         out["commits"] = old.get("commits", 0)
