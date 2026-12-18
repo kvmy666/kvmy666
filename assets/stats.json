@@ -1,20 +1,20 @@
 {
   "modules": {
     "duo": {
-      "downloads": 17925,
+      "downloads": 18067,
       "stars": 99
     },
     "autoexpand": {
-      "downloads": 6829,
+      "downloads": 6933,
       "stars": 57
     },
     "fonts": {
-      "downloads": 5392,
+      "downloads": 5464,
       "stars": 16
     },
     "gboard": {
-      "downloads": 2434,
-      "stars": 15
+      "downloads": 2484,
+      "stars": 16
     }
   },
   "commits": 1293
