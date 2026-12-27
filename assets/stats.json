@@ -1,19 +1,19 @@
 {
   "modules": {
     "duo": {
-      "downloads": 19265,
-      "stars": 106
+      "downloads": 19389,
+      "stars": 107
     },
     "autoexpand": {
-      "downloads": 7260,
+      "downloads": 7283,
       "stars": 54
     },
     "fonts": {
-      "downloads": 6101,
+      "downloads": 6180,
       "stars": 18
     },
     "gboard": {
-      "downloads": 2731,
+      "downloads": 2760,
       "stars": 16
     }
   },
